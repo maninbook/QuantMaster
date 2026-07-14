@@ -1,0 +1,22 @@
+# 파이썬
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 시크릿 (절대 커밋 금지)
+.env
+*.dat
+token.dat
+
+# 원천·대용량 데이터 (라이선스·용량 문제로 제외, README 파이프라인으로 재생성)
+data/
+us/data/
+
+# 수집 로그
+*.log
+results/*.log
+us/results/*.log
+
+# OS
+.DS_Store
